@@ -12,7 +12,7 @@ In order to use BDv2 yourself, you will for the time being have to build it your
     ```
     ```bat
     :: Windows
-    copy other/node-sass\ bindings/win32-ia32-53 node_modules/node-sass/vendor/win32-ia32-53
+    copy "other\node-sass bindings\win32-ia32-53" "node_modules\node-sass\vendor\win32-ia32-53"
     ```
 4. Download the emote data from https://github.com/JsSucks/BetterDiscordApp/releases/tag/emotedb and move it to `tests/data`.
     ```sh
