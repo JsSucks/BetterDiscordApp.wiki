@@ -2,7 +2,7 @@ In order to use BDv2 yourself, you will for the time being have to build it your
 In order to do so, you have to:
 1. Download the the repo (or fork it it you're planning on contributing)
 2. Run `npm install` in the root of the repo
-3. Edit your `discord_desktop_core\index.js to contain the following
+3. Edit your `discord_desktop_core/index.js` (`%APPDATA%/Roaming\discord\0.0.300\modules\discord_desktop_core/index.js` on windows) to contain the following
 ```js
 const { BetterDiscord } = require('[PathToBdFork]/core/dist/main.js');
 const _betterDiscord = new BetterDiscord();
