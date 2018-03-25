@@ -46,17 +46,8 @@ Core rebuild requires full Discord restart. Client and CSS editor bundles can be
 Follow these instructions if you want to test BDv2 exactly how it will run when released. Use this if you're developing plugins and/or themes.
 
 1. Clone the repo.
-2. Change line 17 of `core/src/main.js` from
-    ```js
-    const tests = true;
-    ```
-    to
-    ```js
-    const tests = false;
-    ```
-    Remember to change this back before building BDv2 for development.
-3. Run `npm install` and `npm run release` in the root of the repo. This will delete the `release` directory, including any user data, rebuild it and copy the node-sass bindings.
-4. Download the emote data from https://github.com/JsSucks/BetterDiscordApp/releases/tag/emotedb and move it to `release/data`.
+2. Run `npm install` and `npm run release` in the root of the repo. This will delete the `release` directory, including any user data, rebuild it and copy the node-sass bindings.
+3. Download the emote data from https://github.com/JsSucks/BetterDiscordApp/releases/tag/emotedb and move it to `release/data`.
     ```sh
     # macOS and Linux
     wget https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip
@@ -65,11 +56,11 @@ Follow these instructions if you want to test BDv2 exactly how it will run when 
     mkdir -p release/data
     cp emotes.json release/data/emotes.json
     ```
-5. Edit `discord_desktop_core/index.js` to contain the following:
+4. Edit `discord_desktop_core/index.js` to contain the following:
     ```js
     new (require('path-to-bd-fork/release').BetterDiscord)();
     module.exports = require('./core.asar');
     ```
     This file is located at `%APPDATA%\Roaming\discord\0.0.300\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.250/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.4/modules/discord_desktop_core/index.js` on Linux.
 
-To rebuild the release, follow steps 3 and 4 again.
+To rebuild the release, follow steps 2 and 3 again.
