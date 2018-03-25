@@ -2,7 +2,7 @@ In order to use BDv2 yourself, you will for the time being have to build it your
 
 ### Development
 
-Follow these instructions to set up a development environment for BDv2. [If you just want to test it or write plugins/themes, follow the release section.](#release)
+Follow these instructions to set up a development environment for BDv2. [If you just want to test it or write plugins/themes, go to the release section.](#release)
 
 1. Clone the repo/your fork.
 2. Run `npm install` and `npm run build` in the root of the repo.
@@ -18,7 +18,7 @@ Follow these instructions to set up a development environment for BDv2. [If you 
     :: Windows
     copy "other\node_sass_bindings\win32-ia32-53" "node_modules\node-sass\vendor\win32-ia32-53"
     ```
-4. Download the emote data from https://github.com/JsSucks/BetterDiscordApp/releases/tag/emotedb and move it to `tests/data`.
+4. Download the emote data from https://github.com/JsSucks/BetterDiscordApp/releases/tag/emotedb and move it to `tests/data`. You can skip this step if you don't want to see emotes.
     ```sh
     # macOS and Linux
     wget https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip
@@ -32,7 +32,7 @@ Follow these instructions to set up a development environment for BDv2. [If you 
     new (require('path-to-bd-fork/core/dist/main.js').BetterDiscord)();
     module.exports = require('./core.asar');
     ```
-    This file is located at `%APPDATA%\Roaming\discord\0.0.300\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.250/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.4/modules/discord_desktop_core/index.js` on Linux.
+    For the stable Discord client release, this file is located at `%APPDATA%\Roaming\discord\0.0.300\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.250/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.4/modules/discord_desktop_core/index.js` on Linux.
 
 To rebuild the core and the client and CSS editor bundles, run `npm run build` in the root of the repo.  
 To watch the core, run `npm run watch_core` in the root of the repo.  
@@ -47,7 +47,7 @@ Follow these instructions if you want to test BDv2 exactly how it will run when 
 
 1. Clone the repo.
 2. Run `npm install` and `npm run release` in the root of the repo. This will delete the `release` directory, including any user data, rebuild it and copy the node-sass bindings.
-3. Download the emote data from https://github.com/JsSucks/BetterDiscordApp/releases/tag/emotedb and move it to `release/data`.
+3. Download the emote data from https://github.com/JsSucks/BetterDiscordApp/releases/tag/emotedb and move it to `release/data`. You can skip this step if you don't want to see emotes.
     ```sh
     # macOS and Linux
     wget https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip
@@ -61,6 +61,6 @@ Follow these instructions if you want to test BDv2 exactly how it will run when 
     new (require('path-to-bd-fork/release').BetterDiscord)();
     module.exports = require('./core.asar');
     ```
-    This file is located at `%APPDATA%\Roaming\discord\0.0.300\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.250/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.4/modules/discord_desktop_core/index.js` on Linux.
+    For the stable Discord client release, this file is located at `%APPDATA%\Roaming\discord\0.0.300\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.250/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.4/modules/discord_desktop_core/index.js` on Linux.
 
 To rebuild the release, follow steps 2 and 3 again.
