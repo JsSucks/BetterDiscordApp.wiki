@@ -43,7 +43,7 @@ Core rebuild requires full Discord restart. Client and CSS editor bundles can be
 
 ### Release
 
-Follow these instructions if you want to test BDv2 exactly how it will run when released. Use this if you're developing plugins and/or themes.
+Follow these instructions if you want to test BDv2 exactly how it will run when released. Use this if you're developing plugins and/or themes. This will also generate a package for the installer (`release/full.zip`).
 
 1. Clone the repo.
 2. Run `npm install` and `npm run release` in the root of the repo. This will delete the `release` directory, including any user data, rebuild it and copy the node-sass bindings.
