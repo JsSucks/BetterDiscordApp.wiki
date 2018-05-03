@@ -1,5 +1,10 @@
 In order to use BDv2 yourself, you will for the time being have to build it yourself locally.
 
+#### Notes
+
+- [BetterDiscord v2 currently does not build on Node.js v10 (at least on Linux and macOS).](https://travis-ci.org/JsSucks/BetterDiscordApp/jobs/373971330#L3798) Use Node.js v8 instead for now.
+- Discord Canary was updated to Electron v2.0.0 (was 1.6.15) today/yesterday. If you're using Discord Canary use the node-sass bindings from [here (darwin-x64-57, linux-x64-57 or win32-ia32-57)](https://github.com/sass/node-sass/releases/tag/v4.7.2) instead of `other/node_sass_bindings`. You probably already have these if you're using Node.js v8 on macOS/Linux.
+
 ### Development
 
 Follow these instructions to set up a development environment for BDv2. [If you just want to test it or write plugins/themes, go to the release section.](#release)
@@ -29,10 +34,10 @@ Follow these instructions to set up a development environment for BDv2. [If you 
     ```
 5. Edit `discord_desktop_core/index.js` to contain the following:
     ```js
-    new (require('path-to-bd-fork/core/dist/main.js').BetterDiscord)();
+    new (require('path-to-bd-fork/core').BetterDiscord)();
     module.exports = require('./core.asar');
     ```
-    For the stable Discord client release, this file is located at `%APPDATA%\Roaming\discord\0.0.300\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.250/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.4/modules/discord_desktop_core/index.js` on Linux.
+    For the stable Discord client release, this file is located at `%APPDATA%\Roaming\discord\0.0.301\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.251/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.5/modules/discord_desktop_core/index.js` on Linux.
 
 To rebuild the core and the client and CSS editor bundles, run `npm run build` in the root of the repo.  
 To watch the core, run `npm run watch_core` in the root of the repo.  
@@ -61,6 +66,6 @@ Follow these instructions if you want to test BDv2 exactly how it will run when 
     new (require('path-to-bd-fork/release').BetterDiscord)();
     module.exports = require('./core.asar');
     ```
-    For the stable Discord client release, this file is located at `%APPDATA%\Roaming\discord\0.0.300\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.250/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.4/modules/discord_desktop_core/index.js` on Linux.
+    For the stable Discord client release, this file is located at `%APPDATA%\Roaming\discord\0.0.301\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.251/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.5/modules/discord_desktop_core/index.js` on Linux.
 
 To rebuild the release, follow steps 2 and 3 again.
