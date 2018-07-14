@@ -2,8 +2,7 @@ In order to use BDv2 yourself, you will for the time being have to build it your
 
 #### Notes
 
-- [BetterDiscord v2 currently does not build on Node.js v10 (at least on Linux and macOS).](https://travis-ci.org/JsSucks/BetterDiscordApp/jobs/373971330#L3798) Use Node.js v8 instead for now.
-- Discord Canary was updated to Electron v2.0.0 (was 1.6.15). If you're using Discord Canary use the node-sass bindings from [here (darwin-x64-57, linux-x64-57 or win32-ia32-57)](https://github.com/sass/node-sass/releases/tag/v4.7.2) instead of `other/node_sass_bindings`. You probably already have these if you're using Node.js v8 on macOS/Linux.
+- ~~Discord Canary was updated to Electron v2.0.0 (was 1.6.15). If you're using Discord Canary use the node-sass bindings from [here (darwin-x64-57, linux-x64-57 or win32-ia32-57)](https://github.com/sass/node-sass/releases/tag/v4.7.2) instead of `other/node_sass_bindings`. You probably already have these if you're using Node.js v8 on macOS/Linux.~~
 
 ### Development
 
