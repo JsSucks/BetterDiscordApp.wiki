@@ -38,44 +38,44 @@ Follow these instructions to set up a development environment for BDv2. [If you 
     ```
     For the stable Discord client release, this file is located at `%APPDATA%\discord\0.0.301\modules\discord_desktop_core\index.js` on Windows, `~/Library/Application Support/discord/0.0.251/modules/discord_desktop_core/index.js` on macOS and `~/.config/discord/0.0.5/modules/discord_desktop_core/index.js` on Linux.
 
-**OR**
+    **OR**
 
 5. Navigate to the resources folder* and create a new folder called `app`
 5-1. Inside the folder create a new file `package.json` with the following contents
-```json
-{
-  "name": "betterdiscord",
-  "description": "BetterDiscord",
-  "author": "Jiiks",
-  "version": "2.0.0a",
-  "homepage": "https://betterdiscord.net",
-  "license": "MIT",
-  "main": "index.js",
-  "contributors": [
-    "Jiiks",
-    "Pohky"
-  ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/JsSucks/BetterDiscordApp.git"
-  }
-  "dependencies": {}
-}
-```
+    ```json
+    {
+      "name": "betterdiscord",
+      "description": "BetterDiscord",
+      "author": "Jiiks",
+      "version": "2.0.0a",
+      "homepage": "https://betterdiscord.net",
+      "license": "MIT",
+      "main": "index.js",
+      "contributors": [
+        "Jiiks",
+        "Pohky"
+      ],
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/JsSucks/BetterDiscordApp.git"
+      }
+      "dependencies": {}
+    }
+    ```
 5-2. Also create an `index.js` file with the following contents
-```js
-const path = require('path');
-const Module = require('module');
-const electron = require('electron');
-const basePath = path.join(__dirname, '..', 'app.asar');
-const pkg = require(path.join(basePath, 'package.json'));
-electron.app.getAppPath = () => basePath;
-Module._load(path.join(basePath, pkg.main), null, true);
-new (require('path-to-bd-fork/core').BetterDiscord)();
-```
+    ```js
+    const path = require('path');
+    const Module = require('module');
+    const electron = require('electron');
+    const basePath = path.join(__dirname, '..', 'app.asar');
+    const pkg = require(path.join(basePath, 'package.json'));
+    electron.app.getAppPath = () => basePath;
+    Module._load(path.join(basePath, pkg.main), null, true);
+    new (require('path-to-bd-fork/core').BetterDiscord)();
+    ```
 5-3 (temporarily). In core/src/main.js change `BetterDiscord.hookSessionRequest()` to `electron.app.on('ready', BetterDiscord.hookSessionRequest);` and change the import from `import { BrowserWindow, dialog, session } from 'electron';` to `import electron, { BrowserWindow, dialog, session } from 'electron';`
 
-*For the stable Discord client release, this file is located at `%localappdata%\Discord\app-0.0.301\resources` on Windows.
+    *For the stable Discord client release, this file is located at `%localappdata%\Discord\app-0.0.301\resources` on Windows.
 
 To rebuild the core and the client and CSS editor bundles, run `npm run build` in the root of the repo.  
 To watch the core, run `npm run watch_core` in the root of the repo.  
