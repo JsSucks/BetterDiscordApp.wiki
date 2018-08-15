@@ -40,25 +40,14 @@ Follow these instructions to set up a development environment for BDv2. [If you 
 
     **OR**
 
-5. Navigate to the resources folder* and create a new folder called `app`
+5. Navigate to the resources folder and create a new folder called `app`. For the stable Discord client release, this file is located at `%localappdata%\Discord\app-0.0.301\resources` on Windows.
 6. Inside the folder create a new file `package.json` with the following contents
     ```json
     {
       "name": "betterdiscord",
       "description": "BetterDiscord",
-      "author": "Jiiks",
-      "version": "2.0.0a",
-      "homepage": "https://betterdiscord.net",
-      "license": "MIT",
       "main": "index.js",
-      "contributors": [
-        "Jiiks",
-        "Pohky"
-      ],
-      "repository": {
-        "type": "git",
-        "url": "https://github.com/JsSucks/BetterDiscordApp.git"
-      }
+      "private": true,
       "dependencies": {}
     }
     ```
@@ -71,11 +60,8 @@ Follow these instructions to set up a development environment for BDv2. [If you 
     const pkg = require(path.join(basePath, 'package.json'));
     electron.app.getAppPath = () => basePath;
     Module._load(path.join(basePath, pkg.main), null, true);
-    new (require('path-to-bd-fork/core').BetterDiscord)();
+    electron.app.on('ready', () => {new (require('path-to-bd-fork/core').BetterDiscord)();});
     ```
-8. (temporary step) In core/src/main.js change `BetterDiscord.hookSessionRequest()` to `electron.app.on('ready', BetterDiscord.hookSessionRequest);` and change the import from `import { BrowserWindow, dialog, session } from 'electron';` to `import electron, { BrowserWindow, dialog, session } from 'electron';`
-
-    *For the stable Discord client release, this file is located at `%localappdata%\Discord\app-0.0.301\resources` on Windows.
 
 To rebuild the core and the client and CSS editor bundles, run `npm run build` in the root of the repo.  
 To watch the core, run `npm run watch_core` in the root of the repo.  
