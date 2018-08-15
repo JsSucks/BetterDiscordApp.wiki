@@ -41,7 +41,7 @@ Follow these instructions to set up a development environment for BDv2. [If you 
     **OR**
 
 5. Navigate to the resources folder* and create a new folder called `app`
-5-1. Inside the folder create a new file `package.json` with the following contents
+6. Inside the folder create a new file `package.json` with the following contents
     ```json
     {
       "name": "betterdiscord",
@@ -62,7 +62,7 @@ Follow these instructions to set up a development environment for BDv2. [If you 
       "dependencies": {}
     }
     ```
-5-2. Also create an `index.js` file with the following contents
+7. Also create an `index.js` file with the following contents
     ```js
     const path = require('path');
     const Module = require('module');
@@ -73,7 +73,7 @@ Follow these instructions to set up a development environment for BDv2. [If you 
     Module._load(path.join(basePath, pkg.main), null, true);
     new (require('path-to-bd-fork/core').BetterDiscord)();
     ```
-5-3 (temporarily). In core/src/main.js change `BetterDiscord.hookSessionRequest()` to `electron.app.on('ready', BetterDiscord.hookSessionRequest);` and change the import from `import { BrowserWindow, dialog, session } from 'electron';` to `import electron, { BrowserWindow, dialog, session } from 'electron';`
+8. (temporary step) In core/src/main.js change `BetterDiscord.hookSessionRequest()` to `electron.app.on('ready', BetterDiscord.hookSessionRequest);` and change the import from `import { BrowserWindow, dialog, session } from 'electron';` to `import electron, { BrowserWindow, dialog, session } from 'electron';`
 
     *For the stable Discord client release, this file is located at `%localappdata%\Discord\app-0.0.301\resources` on Windows.
 
