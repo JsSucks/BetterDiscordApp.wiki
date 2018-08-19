@@ -7,7 +7,7 @@ For the time being, you'll have to build BDv2 locally by yourself.
 
 ## Release
 
-Follow this instruction if you want to test how BDv2 would run when it's released to the public, it's also preferred to use this when you're developing a theme or a plugin.
+Follow these instructions if you want to test how BDv2 would run when it's released to the public, it's also preferred to use this when you're developing a theme or a plugin.
 
 This will also generate a zip archive for the installer.
 
@@ -37,7 +37,7 @@ To rebuild the release, follow step 2 and 3 again.
 
 ## Development
 
-Follow this instruction if you're going to set up a development environment for BDv2
+Follow these instructions if you're going to set up a development environment for BDv2
 
 1. Clone the repository
 
