@@ -134,19 +134,19 @@ Core rebuilds requires a full Discord restart, while client and CSS Editor you o
 
 ## Notes
 
-While building, it might throw an error saying that `node-sass` is missing the necessary bindings, in that case, you need to download the following files.
+- While building, it might throw an error saying that `node-sass` is missing the necessary bindings, in that case, you need to download the following files.
 
-- for Windows,
-  - for Node 10, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-x64-64_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-ia32-64_binding.node)
-  - for Node 9, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-x64-59_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-ia32-59_binding.node)
-  - for Node 8, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-x64-64_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-ia32-57_binding.pdb)
-- for macOS,
-  - for Node 10, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/darwin-x64-64_binding.node)
-  - for Node 9, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/darwin-x64-59_binding.node)
-  - for Node 8, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/darwin-x64-57_binding.node)
-- for Linux,
-  - for Node 10, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-x64-64_binding.node)
-  - for Node 9, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-x64-59_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-ia32-59_binding.node)
-  - for Node 8, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-x64-57_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-ia32-57_binding.node)
+   - for Windows,
+     - for Node 10, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-x64-64_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-ia32-64_binding.node)
+     - for Node 9, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-x64-59_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-ia32-59_binding.node)
+     - for Node 8, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-x64-64_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-ia32-57_binding.pdb)
+   - for macOS,
+     - for Node 10, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/darwin-x64-64_binding.node)
+     - for Node 9, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/darwin-x64-59_binding.node)
+     - for Node 8, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/darwin-x64-57_binding.node)
+   - for Linux,
+     - for Node 10, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-x64-64_binding.node)
+     - for Node 9, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-x64-59_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-ia32-59_binding.node)
+     - for Node 8, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-x64-57_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/linux-ia32-57_binding.node)
 
-Once downloaded, make a folder in `node_modules/node-sass/vendor` with a name based on the binding file, for example `win32-x64-64` from `win32-x64-64_binding.node`, then move the binding file over and rename it to `binding.node`
+   Once downloaded, make a folder in `node_modules/node-sass/vendor` with a name based on the binding file, for example `win32-x64-64` from `win32-x64-64_binding.node`, then move the binding file over and rename it to `binding.node`
