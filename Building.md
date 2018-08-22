@@ -22,7 +22,7 @@ This will also generate a zip archive for the installer.
 2. Run `npm ci` and `npm run release` in the root folder  
    *This will delete the `release` directory, including any user data, rebuilds it and copy the `node-sass` bindings*
 
-3. Download the [emote data](https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip) and move it to `release/data`  
+3. Download the [emote data](https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip) and extract the contents to `release/data`  
    You can skip this step if you don't need to see the emotes
 
 4. Edit `discord_desktop_core/index.js` to contain the following
@@ -63,7 +63,7 @@ Follow these instructions if you're going to set up a development environment fo
    cp -R other/node_sass_bindings/linux-x64-53 node_modules/node-sass/vendor/linux-x64-53
    ```
 
-4. Download the [emote data](https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip) and move it to `tests/data`  
+4. Download the [emote data](https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip) and extract the contents to `tests/data`  
    You can skip this step if you don't need to see the emotes
 
 5. There's 3 ways that you can take, the first one by using the inject script and the second and third one being manual injection.
