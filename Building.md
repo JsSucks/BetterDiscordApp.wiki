@@ -71,7 +71,7 @@ Follow these instructions if you're going to set up a development environment fo
    #### Using the provided script
 
    Run `npm run inject` in the root folder  
-   If you want to install to other release channels likPTB and Canary as well, you can run `npm run inject ptbor `npm run inject canary`
+   If you want to install to other release channels like PTB and Canary, you can run `npm run inject ptb` or `npm run inject canary`
 
    The script injects the same way as the instructions below for injecting through local
 
