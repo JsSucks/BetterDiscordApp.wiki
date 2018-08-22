@@ -9,7 +9,7 @@ For the time being, you'll have to build BDv2 locally by yourself.
 
 ## Requirements
 
-- Node 6.7 or later
+- Node 6 or later
 
 ## Release
 
