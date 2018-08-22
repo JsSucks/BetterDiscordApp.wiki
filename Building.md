@@ -127,7 +127,7 @@ Follow these instructions if you're going to set up a development environment fo
 
 To rebuild all, run `npm run build`  
 To watch the core, run `npm run watch_core`  
-To watch the client, run `npm run watch_client`
+To watch the client, run `npm run watch_client`  
 To watch the CSS Editor, ruun `npm run watch_csseditor`
 
 Core rebuilds requires a full Discord restart, while client and CSS Editor you only need to reload Discord by pressing `Ctrl/Cmd + R`
