@@ -134,7 +134,7 @@ Core rebuilds requires a full Discord restart, while client and CSS Editor you o
 
 ## Notes
 
-While building, it may error with it saying that `node-sass` is missing the necessary bindings, in that case, you need to download the following files.
+While building, it might throw an error saying that `node-sass` is missing the necessary bindings, in that case, you need to download the following files.
 
 - for Windows,
   - for Node 10, [x64](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-x64-64_binding.node) | [x86](https://github.com/sass/node-sass/releases/download/v4.9.3/win32-ia32-64_binding.node)
