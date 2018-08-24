@@ -9,7 +9,8 @@ For the time being, you'll have to build BDv2 locally by yourself.
 
 ## Requirements
 
-- Node 6 or later
+- Node.js v6 or later
+- [libsecret](https://github.com/atom/node-keytar/blob/v4.2.1/README.md#on-linux) if using Linux
 
 ## Release
 
