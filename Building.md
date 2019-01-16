@@ -19,7 +19,7 @@ Follow these instructions if you want to test how BDv2 would run when it's relea
 This will also generate a zip archive for the installer.
 
 1. Clone the repository.
-2. Run `npm ci` and `npm run release` in the root folder.  
+2. Run `npm install` and `npm run release` in the root folder.  
     *This will delete the `release` directory, including any user data, rebuild it and copy the `node-sass` and `keytar` bindings.*
 3. Download the [emote data](https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip) and extract the contents to `release/data`.  
     You can skip this step if you don't want to see emotes.
@@ -32,7 +32,7 @@ To rebuild the release, run `npx gulp build-release`.
 Follow these instructions if you're going to set up a development environment for BDv2.
 
 1. Clone the repository.
-2. Run `npm ci` and `npm run build` in the root folder.
+2. Run `npm install` and `npm run build` in the root folder.
 3. Download the [emote data](https://github.com/JsSucks/BetterDiscordApp/releases/download/emotedb/emotes.zip) and extract the contents to `tests/data`.  
     You can skip this step if you don't want to see emotes.
 4. [Modify Discord to load BetterDiscord.](#injecting)
