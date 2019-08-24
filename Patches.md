@@ -12,7 +12,7 @@ MessageGroup                    | Yes               | N/A           | Yes
 ImageWrapper (Image)            | Yes               | Yes           | Yes
 ChannelMember (MemberListItem)  | Yes               | Yes           | Yes
 NameTag (function)              | Yes               | N/A           | N/A
-Guild                           | No                | -             | -
+Guild                           | Yes               | Yes           | Yes
 Channel                         | Yes               | N/A           | Yes
 ChannelTextArea                 | Yes               | N/A           | N/A
 GuildTextChannel (TextChannel)  | Yes               | Yes           | Yes
