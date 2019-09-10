@@ -10,7 +10,7 @@ Spoiler                         | Yes               | Yes           | N/A
 MessageAccessories              | Yes               | N/A           | N/A
 MessageGroup                    | No                | N/A           | Yes
 ImageWrapper (Image)            | Yes               | Yes           | Yes
-ChannelMember (MemberListItem)  | No                | Yes           | Yes
+ChannelMember (MemberListItem)  | Yes               | No            | Yes
 NameTag (function)              | Yes               | N/A           | N/A
 Guild                           | No                | Yes           | Yes
 Channel                         | Yes               | N/A           | Yes
