@@ -4,20 +4,20 @@
 
 Component                       | Selector works    | Filter works  | Data attributes work
 --------------------------------|-------------------|---------------|-----------------------
-Message                         | Yes               | Yes           | Yes
-MessageContent                  | Yes               | Yes           | N/A
+Message                         | No                | Yes           | Yes
+MessageContent                  | No                | Yes           | N/A
 Spoiler                         | Yes               | Yes           | N/A
 MessageAccessories              | Yes               | N/A           | N/A
-MessageGroup                    | Yes               | N/A           | Yes
+MessageGroup                    | No                | N/A           | Yes
 ImageWrapper (Image)            | Yes               | Yes           | Yes
-ChannelMember (MemberListItem)  | Yes               | Yes           | Yes
+ChannelMember (MemberListItem)  | No                | Yes           | Yes
 NameTag (function)              | Yes               | N/A           | N/A
-Guild                           | Yes               | Yes           | Yes
+Guild                           | No                | Yes           | Yes
 Channel                         | Yes               | N/A           | Yes
 ChannelTextArea                 | Yes               | N/A           | N/A
 GuildTextChannel (TextChannel)  | Yes               | Yes           | Yes
 GuildVoiceChannel (VoiceChannel) | Yes               | Yes           | Yes
-DirectMessage (PrivateChannel)  | Yes               | Yes           | Yes
+DirectMessage (PrivateChannel)  | No                | Yes           | Yes
 UserProfileModal (UserProfileBody) | Yes            | Yes           | Yes
 UserPopout                      | Yes               | Yes           | Yes
 UploadArea                      | Yes               | N/A           | N/A
